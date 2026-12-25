@@ -1,13 +1,14 @@
 # Data Wrangling Final Project
 
-This repository starts with a simple dataset loading check based on the provided course labs.
+The project loads the provided dataset and checks its structure and basic data quality using methods from the course labs.
 
-## Run the first check
+## Run the checks
 
 From this folder, run:
 
 ```powershell
-python dataset_head.py
+python index.py
+python dataset_profile.py
 ```
 
-The script loads `netflix_movies_detailed_up_to_2025.csv` with pandas and prints `movies.head()`.
+`index.py` prints the first five rows. `dataset_profile.py` reports column types, missing values, and duplicate rows.
