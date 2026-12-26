@@ -1,0 +1,320 @@
+release_year,genre,movie_count
+2010,Action,208
+2010,Adventure,110
+2010,Animation,104
+2010,Comedy,321
+2010,Crime,110
+2010,Documentary,60
+2010,Drama,445
+2010,Family,104
+2010,Fantasy,96
+2010,History,41
+2010,Horror,148
+2010,Music,25
+2010,Mystery,86
+2010,Romance,179
+2010,Science Fiction,96
+2010,TV Movie,61
+2010,Thriller,242
+2010,Unknown,1
+2010,War,21
+2010,Western,10
+2011,Action,210
+2011,Adventure,111
+2011,Animation,101
+2011,Comedy,344
+2011,Crime,86
+2011,Documentary,55
+2011,Drama,449
+2011,Family,106
+2011,Fantasy,88
+2011,History,38
+2011,Horror,148
+2011,Music,28
+2011,Mystery,67
+2011,Romance,150
+2011,Science Fiction,101
+2011,TV Movie,62
+2011,Thriller,203
+2011,War,28
+2011,Western,5
+2012,Action,200
+2012,Adventure,102
+2012,Animation,112
+2012,Comedy,324
+2012,Crime,107
+2012,Documentary,56
+2012,Drama,428
+2012,Family,99
+2012,Fantasy,86
+2012,History,34
+2012,Horror,140
+2012,Music,34
+2012,Mystery,74
+2012,Romance,156
+2012,Science Fiction,92
+2012,TV Movie,54
+2012,Thriller,223
+2012,Unknown,4
+2012,War,27
+2012,Western,6
+2013,Action,194
+2013,Adventure,99
+2013,Animation,107
+2013,Comedy,296
+2013,Crime,121
+2013,Documentary,62
+2013,Drama,446
+2013,Family,75
+2013,Fantasy,85
+2013,History,29
+2013,Horror,127
+2013,Music,31
+2013,Mystery,55
+2013,Romance,143
+2013,Science Fiction,95
+2013,TV Movie,45
+2013,Thriller,231
+2013,Unknown,1
+2013,War,9
+2013,Western,7
+2014,Action,199
+2014,Adventure,118
+2014,Animation,88
+2014,Comedy,296
+2014,Crime,111
+2014,Documentary,41
+2014,Drama,449
+2014,Family,94
+2014,Fantasy,68
+2014,History,30
+2014,Horror,138
+2014,Music,29
+2014,Mystery,68
+2014,Romance,161
+2014,Science Fiction,87
+2014,TV Movie,48
+2014,Thriller,224
+2014,Unknown,1
+2014,War,28
+2014,Western,7
+2015,Action,197
+2015,Adventure,120
+2015,Animation,102
+2015,Comedy,295
+2015,Crime,88
+2015,Documentary,50
+2015,Drama,471
+2015,Family,94
+2015,Fantasy,87
+2015,History,58
+2015,Horror,143
+2015,Music,34
+2015,Mystery,74
+2015,Romance,166
+2015,Science Fiction,103
+2015,TV Movie,73
+2015,Thriller,223
+2015,Unknown,1
+2015,War,28
+2015,Western,10
+2016,Action,212
+2016,Adventure,124
+2016,Animation,99
+2016,Comedy,276
+2016,Crime,106
+2016,Documentary,37
+2016,Drama,485
+2016,Family,95
+2016,Fantasy,80
+2016,History,55
+2016,Horror,136
+2016,Music,27
+2016,Mystery,75
+2016,Romance,189
+2016,Science Fiction,86
+2016,TV Movie,51
+2016,Thriller,225
+2016,Unknown,3
+2016,War,33
+2016,Western,12
+2017,Action,214
+2017,Adventure,124
+2017,Animation,106
+2017,Comedy,271
+2017,Crime,128
+2017,Documentary,50
+2017,Drama,455
+2017,Family,98
+2017,Fantasy,105
+2017,History,55
+2017,Horror,132
+2017,Music,23
+2017,Mystery,91
+2017,Romance,166
+2017,Science Fiction,105
+2017,TV Movie,44
+2017,Thriller,234
+2017,Unknown,5
+2017,War,36
+2017,Western,9
+2018,Action,212
+2018,Adventure,132
+2018,Animation,85
+2018,Comedy,276
+2018,Crime,132
+2018,Documentary,31
+2018,Drama,457
+2018,Family,77
+2018,Fantasy,104
+2018,History,63
+2018,Horror,149
+2018,Music,26
+2018,Mystery,86
+2018,Romance,187
+2018,Science Fiction,105
+2018,TV Movie,46
+2018,Thriller,240
+2018,Unknown,2
+2018,War,30
+2018,Western,8
+2019,Action,201
+2019,Adventure,130
+2019,Animation,111
+2019,Comedy,255
+2019,Crime,121
+2019,Documentary,42
+2019,Drama,422
+2019,Family,101
+2019,Fantasy,92
+2019,History,60
+2019,Horror,152
+2019,Music,28
+2019,Mystery,83
+2019,Romance,162
+2019,Science Fiction,81
+2019,TV Movie,31
+2019,Thriller,268
+2019,Unknown,5
+2019,War,38
+2019,Western,7
+2020,Action,166
+2020,Adventure,94
+2020,Animation,87
+2020,Comedy,256
+2020,Crime,80
+2020,Documentary,57
+2020,Drama,420
+2020,Family,99
+2020,Fantasy,99
+2020,History,48
+2020,Horror,161
+2020,Music,38
+2020,Mystery,71
+2020,Romance,212
+2020,Science Fiction,78
+2020,TV Movie,34
+2020,Thriller,200
+2020,Unknown,3
+2020,War,27
+2020,Western,7
+2021,Action,206
+2021,Adventure,119
+2021,Animation,128
+2021,Comedy,245
+2021,Crime,123
+2021,Documentary,46
+2021,Drama,424
+2021,Family,114
+2021,Fantasy,110
+2021,History,62
+2021,Horror,161
+2021,Music,32
+2021,Mystery,91
+2021,Romance,159
+2021,Science Fiction,98
+2021,TV Movie,29
+2021,Thriller,240
+2021,Unknown,3
+2021,War,29
+2021,Western,11
+2022,Action,229
+2022,Adventure,130
+2022,Animation,114
+2022,Comedy,290
+2022,Crime,125
+2022,Documentary,69
+2022,Drama,370
+2022,Family,102
+2022,Fantasy,114
+2022,History,41
+2022,Horror,185
+2022,Music,34
+2022,Mystery,113
+2022,Romance,142
+2022,Science Fiction,93
+2022,TV Movie,15
+2022,Thriller,263
+2022,Unknown,3
+2022,War,24
+2022,Western,11
+2023,Action,236
+2023,Adventure,117
+2023,Animation,102
+2023,Comedy,286
+2023,Crime,113
+2023,Documentary,40
+2023,Drama,411
+2023,Family,87
+2023,Fantasy,97
+2023,History,57
+2023,Horror,171
+2023,Music,18
+2023,Mystery,92
+2023,Romance,152
+2023,Science Fiction,95
+2023,TV Movie,19
+2023,Thriller,279
+2023,Unknown,2
+2023,War,31
+2023,Western,7
+2024,Action,227
+2024,Adventure,83
+2024,Animation,86
+2024,Comedy,267
+2024,Crime,122
+2024,Documentary,68
+2024,Drama,412
+2024,Family,70
+2024,Fantasy,83
+2024,History,46
+2024,Horror,180
+2024,Music,40
+2024,Mystery,64
+2024,Romance,125
+2024,Science Fiction,83
+2024,TV Movie,4
+2024,Thriller,294
+2024,Unknown,7
+2024,War,21
+2024,Western,7
+2025,Action,128
+2025,Adventure,55
+2025,Animation,47
+2025,Comedy,235
+2025,Crime,65
+2025,Documentary,152
+2025,Drama,366
+2025,Family,57
+2025,Fantasy,56
+2025,History,15
+2025,Horror,154
+2025,Music,41
+2025,Mystery,52
+2025,Romance,122
+2025,Science Fiction,56
+2025,TV Movie,12
+2025,Thriller,180
+2025,Unknown,66
+2025,War,10
+2025,Western,2
