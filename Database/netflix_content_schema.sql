@@ -1,5 +1,3 @@
--- Netflix Content Analytics database schema
--- Run this script on a new SQLite database, then load the project data.
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE movies (
@@ -41,8 +39,7 @@ CREATE TABLE movie_countries (
 );
 
 -- Query: genre_summary
--- Average score and number of rated titles by genre.
-SELECT g.genre, COUNT(*) AS movie_count, AVG(m.vote_average) AS average_score
+SELECT g.genre, COUNT(*) AS movie_count, AVG(m.vote_average) AS avg_score
 FROM movies AS m
 JOIN movie_genres AS mg ON m.show_id = mg.show_id
 JOIN genres AS g ON mg.genre_id = g.genre_id
@@ -51,8 +48,7 @@ GROUP BY g.genre
 ORDER BY movie_count DESC;
 
 -- Query: country_summary
--- Average score and number of rated titles by country of origin.
-SELECT c.country_name, COUNT(*) AS movie_count, AVG(m.vote_average) AS average_score
+SELECT c.country_name, COUNT(*) AS movie_count, AVG(m.vote_average) AS avg_score
 FROM movies AS m
 JOIN movie_countries AS mc ON m.show_id = mc.show_id
 JOIN countries AS c ON mc.country_id = c.country_id
@@ -61,7 +57,6 @@ GROUP BY c.country_name
 ORDER BY movie_count DESC;
 
 -- Query: genre_year
--- Genre counts by release year.
 SELECT m.release_year, g.genre, COUNT(*) AS movie_count
 FROM movies AS m
 JOIN movie_genres AS mg ON m.show_id = mg.show_id
@@ -70,7 +65,6 @@ GROUP BY m.release_year, g.genre
 ORDER BY m.release_year, g.genre;
 
 -- Query: top_movies
--- Ten highest-rated titles with at least 1,000 votes.
 SELECT title, release_year, vote_average, vote_count
 FROM movies
 WHERE vote_count >= 1000

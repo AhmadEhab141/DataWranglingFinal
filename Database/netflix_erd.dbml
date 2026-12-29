@@ -1,0 +1,45 @@
+Table movies {
+  show_id text [pk]
+  title text [not null]
+  release_year integer [not null]
+  popularity real [not null]
+  vote_count integer [not null]
+  vote_average real [not null]
+  popularity_norm real [not null]
+  vote_count_norm real [not null]
+  score_group text [not null]
+}
+
+Table genres {
+  genre_id integer [pk]
+  genre text [not null, unique]
+}
+
+Table countries {
+  country_id integer [pk]
+  country_name text [not null, unique]
+}
+
+Table movie_genres {
+  show_id text [not null]
+  genre_id integer [not null]
+  indexes {
+    (show_id, genre_id) [pk]
+  }
+}
+
+Table movie_countries {
+  show_id text [not null]
+  country_id integer [not null]
+  indexes {
+    (show_id, country_id) [pk]
+  }
+}
+
+Ref: movie_genres.genre_id > genres.genre_id
+
+Ref: movie_genres.show_id > movies.show_id
+
+Ref: movie_countries.country_id > countries.country_id
+
+Ref: movie_countries.show_id > movies.show_id
